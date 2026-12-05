@@ -1,4 +1,4 @@
-# FuckExFileManager (OUTDATED)
+# FuckExFileManager
 
 An Xposed module for **EX File Manager** that unlocks Pro features and eliminates advertisements dynamically using DexKit.
 
